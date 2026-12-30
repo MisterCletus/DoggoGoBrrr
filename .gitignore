@@ -1,0 +1,25 @@
+# Local captures, private config and generated files
+*.log
+*.csv
+*.sav
+*.zip
+*.tar.gz
+*.bak
+*.backup
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mkv
+*.exe
+*.dll
+*.pak
+*.ucas
+*.utoc
+*.pdb
+*.pyc
+__pycache__/
+.local/
+captures/
+backups/
